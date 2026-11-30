@@ -1,0 +1,8 @@
+.DS_Store
+build/
+DerivedData/
+AirliftFFI.xcframework/
+rust-core/target/
+*.ipa
+GoBridge/*.a
+GoBridge/*.h
